@@ -16,7 +16,6 @@ with open(zpath, 'rb') as f:
 entry = {"datetime": int(meta['post-timestamp']), "type": "unofficial", "version": "24.0",
          "files": [{"filename": name, "os_patch_level": meta['post-security-patch-level'],
                     "os_sdk_level": int(meta['post-sdk-level']),
-                    "ota_property_files": meta['ota-property-files'].strip(),
                     "sha256": h.hexdigest(), "size": os.path.getsize(zpath),
                     "url": f"https://downloads.sourceforge.net/project/lineageos-scout/{folder}/{name}"}]}
 try:
