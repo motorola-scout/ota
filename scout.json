@@ -1,5 +1,20 @@
 [
   {
+    "datetime": 1797356309,
+    "type": "unofficial",
+    "version": "24.0",
+    "files": [
+      {
+        "filename": "lineage-24.0-20261215-UNOFFICIAL-scout.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "sha256": "aead3dbd25313a557bd0ec62f441a3e3c691039831f91b247d1f5c5d3e637b22",
+        "size": 2671525775,
+        "url": "https://downloads.sourceforge.net/project/lineageos-scout/20261215/lineage-24.0-20261215-UNOFFICIAL-scout.zip"
+      }
+    ]
+  },
+  {
     "datetime": 1797177703,
     "type": "unofficial",
     "version": "24.0",
